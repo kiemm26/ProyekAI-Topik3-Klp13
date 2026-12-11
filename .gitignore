@@ -1,0 +1,7 @@
+*.zip
+notebook/.ipynb_checkpoints/
+notebook/arsip/
+AGENTS.MD
+docs/LaporanProyekAkhir.txt
+.DS_Store
+.vs_code
